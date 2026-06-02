@@ -1,0 +1,7 @@
+[project]
+name = "sort-by-folders"
+version = "1.0.0"
+description = "Simple script to sort files by folders"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
