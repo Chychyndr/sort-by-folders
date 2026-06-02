@@ -35,7 +35,7 @@ CATEGORIES = {
 SKIP_FOLDERS = set(CATEGORIES.keys()) | {"other"}
 
 def safe_move(src, dst_dir):
-    """Перемещает файл, избегая конфликта имён"""
+    """Move file, avoiding name conflicts"""
     os.makedirs(dst_dir, exist_ok=True)
     name, ext = os.path.splitext(os.path.basename(src))
     dst = os.path.join(dst_dir, name + ext)
@@ -78,6 +78,6 @@ def sort_files(folder_path):
         safe_move(src_path, dst_dir)
 
 if __name__ == "__main__":
-    folder = input("Введите путь к папке: ").strip().strip('"')
+    folder = input("Enter the path to the folder: ").strip().strip('"')
     sort_files(folder)
-    print("Готово!")
+    print("Done!")

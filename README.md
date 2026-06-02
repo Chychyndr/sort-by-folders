@@ -35,7 +35,7 @@ Then enter the path to the folder you want to sort.
 Example:
 
 ```text
-Введите путь к папке: C:\Users\User\Downloads
+Enter the path to the folder: C:\Users\User\Downloads
 ```
 
 ## Note
