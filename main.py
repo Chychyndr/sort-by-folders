@@ -61,7 +61,7 @@ def pick_category(ext):
 def sort_files(folder_path):
     folder_path = os.path.abspath(folder_path)
 
-    # создаём папки
+    # Create category folders
     for folder in list(CATEGORIES.keys()) + ["other"]:
         os.makedirs(os.path.join(folder_path, folder), exist_ok=True)
 
