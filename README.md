@@ -1,4 +1,4 @@
-# sortbyfolders
+# Sort by Folders
 
 A small Python script that sorts files in a selected folder by type.
 
@@ -41,3 +41,7 @@ Enter the path to the folder: C:\Users\User\Downloads
 ## Note
 
 The script moves files, so test it on a small folder first.
+
+## License
+
+[MIT](LICENSE)
